@@ -17,6 +17,13 @@ Click **Watch → Custom → Releases** to get notified of each update.
 **[findMe]** is on Crowd Supply until January 30, 2027:
 https://www.crowdsupply.com/x-log-elektronik/findme-tag-and-hub
 
-### License
+## License
 
-MIT and Apache 2.0 (dual license). Made by x-log Elektronik GmbH, Germany.
+Licensed under either of
+
+- Apache License, Version 2.0 ([LICENSE-APACHE](LICENSE-APACHE))
+- MIT License ([LICENSE-MIT](LICENSE-MIT))
+
+at your option. Unless you explicitly state otherwise, any contribution you submit is dual-licensed as above, without additional terms.
+
+Copyright (c) 2026 x-log Elektronik GmbH
